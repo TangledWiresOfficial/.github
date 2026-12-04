@@ -2,7 +2,7 @@
 
 ## Contributing
 
-When contributing to one of our projects, please follow our [Developer Guide](https://devguide.tangledwires.co.uk).
+When contributing to our projects, please follow the [Developer Guide](https://devguide.tangledwires.co.uk).
 
 ## Security Policy
 
