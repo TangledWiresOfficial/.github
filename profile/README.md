@@ -6,4 +6,4 @@ When contributing to our projects, please follow the [Developer Guide](https://d
 
 ## Security Policy
 
-Please see [our website](https://tangledwires.co.uk/legal/security-policy) for our security policy.
+Please see [our website](https://tangledwires.co.uk/security-policy) for our security policy.
